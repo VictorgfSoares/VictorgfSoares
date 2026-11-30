@@ -81,6 +81,6 @@ Projeto acadêmico desenvolvido utilizando Java e Spring Boot, com foco na aplic
       src="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
----
+
 
 ⭐ Obrigado pela visita! Fique à vontade para explorar meus projetos.
