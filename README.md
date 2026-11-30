@@ -70,9 +70,14 @@ Projeto acadêmico desenvolvido utilizando Java e Spring Boot, com foco na aplic
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/dist/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/dist/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/dist/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/github-contribution-grid-snake-dark.svg">
+
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/github-contribution-grid-snake.svg">
+
+    <img alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/VictorgfSoares/VictorgfSoares/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
 
